@@ -1,0 +1,21 @@
+{
+  "name": "hoston",
+  "version": "1.0.2",
+  "description": "Hoston CLI - Domain quick setup tool",
+  "main": "index.js",
+  "bin": {
+    "hoston": "bin/cli.js",
+    "hostonai": "bin/cli.js"
+  },
+  "scripts": {
+    "publish:all": "npm publish --access public && node scripts/publish-hostonai.js"
+  },
+  "keywords": [
+    "hoston",
+    "hostonai",
+    "domain",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT"
+}
